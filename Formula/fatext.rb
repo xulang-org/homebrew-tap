@@ -4,30 +4,30 @@
 class Fatext < Formula
   desc "Single-binary CLI client for fatext.com (E2EE messaging, MCP, P2P tunnels)"
   homepage "https://fatext.com"
-  version "1.3.0"
+  version "1.3.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://fatext.com/dl/fatext-v1.3.0-macos-arm64.tar.gz"
-      sha256 "f9a1e97b615fbfdabc54e91728f6354683a6ccf5a757d0774bd740d490014e5a"
+      url "https://fatext.com/dl/fatext-v1.3.1-macos-arm64.tar.gz"
+      sha256 "d115b5de658b28fde79608936d11e5b58d8c6f716dd996a868934fa8ee7ae1d5"
     end
 
     on_intel do
-      url "https://fatext.com/dl/fatext-v1.3.0-macos-x64.tar.gz"
-      sha256 "54bf36dbc226cc4886a4c4e3102533a928eee4eaaeb577cd778384735bb4ac20"
+      url "https://fatext.com/dl/fatext-v1.3.1-macos-x64.tar.gz"
+      sha256 "b128da617f00e731f1a6bf1c4a8c7383076b14dd46a83a2a11d8030543a2ff4c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://fatext.com/dl/fatext-v1.3.0-linux-arm64.tar.gz"
-      sha256 "9b0674363dfec4674ce905f2797d7bab905cfb2ff6ce848c3e9835c252f5cf6f"
+      url "https://fatext.com/dl/fatext-v1.3.1-linux-arm64.tar.gz"
+      sha256 "aa2df1e187d646068535c35c990df354a6b6a86f61d6367d595eef5643864c9e"
     end
 
     on_intel do
-      url "https://fatext.com/dl/fatext-v1.3.0-linux-x64.tar.gz"
-      sha256 "bc22083ed4adfd851649043b545a125d7b105349ceaa43f1f0f3283e5ebbf7d4"
+      url "https://fatext.com/dl/fatext-v1.3.1-linux-x64.tar.gz"
+      sha256 "9cb2631127997626186d1b99483c37da54eaf4c6b0e2b6ee5b18ad5b69a56727"
     end
   end
 
