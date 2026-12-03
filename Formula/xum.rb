@@ -4,30 +4,30 @@
 class Xum < Formula
   desc "GPU-first multi-core media & AI engine written in Xu"
   homepage "https://github.com/xulang-org/xum"
-  version "0.3.0"
+  version "0.3.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/xulang-org/xum/releases/download/v0.3.0/xum-v0.3.0-macos-arm64.tar.gz"
-      sha256 "f45ac2e9c72140ee711f30feb2f603f7041e9ff61580f826efd341b71ae5390c"
+      url "https://github.com/xulang-org/xum/releases/download/v0.3.2/xum-v0.3.2-macos-arm64.tar.gz"
+      sha256 "bab9518fa528eb93f2a331a66c5860205375e613a01c17f135f69b17514321d1"
     end
 
     on_intel do
-      url "https://github.com/xulang-org/xum/releases/download/v0.3.0/xum-v0.3.0-macos-x64.tar.gz"
-      sha256 "07773ca775a0a24c9c69e5799907b8501d7b7ff67b54b8d00a393ef41e0d0d1b"
+      url "https://github.com/xulang-org/xum/releases/download/v0.3.2/xum-v0.3.2-macos-x64.tar.gz"
+      sha256 "9aa7d7294e0d53b376635610091e623a9c0a8683f9f571a9e39da244649130da"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/xulang-org/xum/releases/download/v0.3.0/xum-v0.3.0-linux-arm64.tar.gz"
-      sha256 "715c7f550c8c6e310d7d6ab32ea29dc150ebeb4828331cfb24c93dd19ff0b4ca"
+      url "https://github.com/xulang-org/xum/releases/download/v0.3.2/xum-v0.3.2-linux-arm64.tar.gz"
+      sha256 "cfd18c326824e8bc8330a4f72982217a79a4ead8c68a1ba6953ceee30dc030b4"
     end
 
     on_intel do
-      url "https://github.com/xulang-org/xum/releases/download/v0.3.0/xum-v0.3.0-linux-x64.tar.gz"
-      sha256 "a1e0f6ee4579e6cae024c9350dee1fba395983f3630bf82b63a8225aba21ab8e"
+      url "https://github.com/xulang-org/xum/releases/download/v0.3.2/xum-v0.3.2-linux-x64.tar.gz"
+      sha256 "2aaf5b5bcc6e6496d44c23c9588fcff15aaf8b2ad2e2b9a034da9299f0358e82"
     end
   end
 
