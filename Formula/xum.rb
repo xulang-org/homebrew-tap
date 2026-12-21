@@ -5,7 +5,7 @@ class Xum < Formula
   desc "GPU-first multi-core media & AI engine written in Xu"
   homepage "https://github.com/xulang-org/xum"
   version "0.3.2"
-  license "MIT"
+  license :cannot_represent
 
   on_macos do
     on_arm do
