@@ -4,30 +4,30 @@
 class Fatext < Formula
   desc "Single-binary CLI client for fatext.com (E2EE messaging, MCP, P2P tunnels)"
   homepage "https://fatext.com"
-  version "1.4.1"
+  version "2.3.2"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://fatext.com/dl/fatext-v1.4.1-macos-arm64.tar.gz"
-      sha256 "4edca684d464891cf6f22a0715d5fc8eec7f523b01a2b06c9caa597dfa7e21d5"
+      url "https://github.com/xulang-org/fatext-cli/releases/download/v2.3.2/fatext-v2.3.2-macos-arm64.tar.gz"
+      sha256 "7a8fcaa039207d6356f42b41f7f751ce4984e800242f539a6c358bb713518ff"
     end
 
     on_intel do
-      url "https://fatext.com/dl/fatext-v1.4.1-macos-x64.tar.gz"
-      sha256 "9eb4f53e7fcfd6e1a5cfef61d34d164fac483514bcda978c2e1894ac44b50c24"
+      url "https://github.com/xulang-org/fatext-cli/releases/download/v2.3.2/fatext-v2.3.2-macos-x64.tar.gz"
+      sha256 "65143c2f2e10a772381e200da4e42415beb0cd2f0751d4bfa30303c9b599455c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://fatext.com/dl/fatext-v1.4.1-linux-arm64.tar.gz"
-      sha256 "620d09c21fc86fd740bde2cff1bfad17ea7447f64e5a829db7e4d8dc71f13cfa"
+      url "https://github.com/xulang-org/fatext-cli/releases/download/v2.3.2/fatext-v2.3.2-linux-arm64.tar.gz"
+      sha256 "a53c692a6bc3ec9e6dfa0a2e84b98b8555dd9b05a6fde22766441d524ea3409b"
     end
 
     on_intel do
-      url "https://fatext.com/dl/fatext-v1.4.1-linux-x64.tar.gz"
-      sha256 "6570890e71504739505422d42a61fe7caa07620708b8ffe916f567f3c57b0259"
+      url "https://github.com/xulang-org/fatext-cli/releases/download/v2.3.2/fatext-v2.3.2-linux-x64.tar.gz"
+      sha256 "bc0128481588a9484317afe9b3485ba3fb9a9317faab98ea7ff52533f70c2304"
     end
   end
 
